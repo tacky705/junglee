@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이정 Jung Lee · 이력</title>
+<meta name="description" content="이정(Jung Lee) 이력. 클라우드 인프라와 SAP Cloud ERP 운영 경험, 한국어·영어 Native.">
+<meta name="theme-color" content="#1846c8">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --paper:#f5f6f3;
+  --ink:#14171a;
+  --ink-2:#4a5058;
+  --line:#1846c8;
+  --line-deep:#0f2f8f;
+  --rule:#14171a;
+  --hair:#c9ccc6;
+  --u:8px;
+  --when:9.5rem;
+  --rail:2.75rem;
+  --rx:calc(var(--when) + var(--rail) / 2);
+  --gap:64px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;scrollbar-color:var(--ink-2) var(--paper)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  font-family:'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);color:var(--ink);
+  font-size:1rem;line-height:1.7;
+  font-feature-settings:"tnum" 1;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;overflow-wrap:break-word;
+}
+::selection{background:var(--line);color:#fff}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--line);outline-offset:3px;border-radius:2px}
+ul{list-style:none}
+
+/* ---------- Masthead band ---------- */
+.mast{
+  position:sticky;top:0;z-index:10;
+  background:var(--line);color:#fff;
+  border-bottom:2px solid var(--line-deep);
+}
+.mast-in{
+  max-width:1120px;margin:0 auto;padding:0 24px;
+  height:64px;
+  display:flex;align-items:center;gap:32px;
+}
+.mast-id{font-weight:800;letter-spacing:.02em;white-space:nowrap;text-decoration:none}
+.mast-id span{font-weight:500;opacity:.8;margin-left:.5em}
+.mast nav{display:flex;gap:24px;font-size:.9375rem;font-weight:600;overflow-x:auto;scrollbar-width:none}
+.mast nav::-webkit-scrollbar{display:none}
+.mast nav a{text-decoration:none;white-space:nowrap;padding:4px 0;border-bottom:2px solid transparent}
+.mast nav a:hover{border-bottom-color:#fff}
+.mast a:focus-visible{outline-color:#fff}
+.mast-end{margin-left:auto;display:flex;align-items:center;gap:24px;white-space:nowrap}
+.mast-date{font-size:.8125rem;opacity:.85}
+.mast-out{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#fff;color:var(--line-deep);font-weight:700;font-size:.875rem;
+  padding:6px 14px;border-radius:2px;text-decoration:none;
+  transition:background-color .2s cubic-bezier(.16,1,.3,1);
+}
+.mast-out:hover{background:#dfe6fb}
+.mast-out svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* ---------- Page ---------- */
+main{max-width:1120px;margin:0 auto;padding:0 24px 96px}
+
+.title{
+  padding:56px 0 0;
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 56px;align-items:end;
+}
+.title h1,.lede{grid-column:1}
+.facts{grid-column:2;grid-row:1 / span 2}
+.title h1{
+  font-size:clamp(3rem,7vw,4.75rem);font-weight:800;line-height:1.05;letter-spacing:-.035em;
+}
+.title h1 span{display:block;font-size:clamp(1.375rem,3.4vw,2.25rem);font-weight:600;letter-spacing:-.01em;color:var(--ink-2);margin-top:12px}
+.lede{max-width:40em;font-size:1.1875rem;line-height:1.65;margin-top:24px}
+.facts{
+  display:grid;grid-template-columns:1fr 1fr;
+  border-top:2px solid var(--rule);
+}
+.facts div{padding:14px 16px 14px 0;border-bottom:1px solid var(--hair)}
+.facts div:nth-child(even){border-left:1px solid var(--hair);padding-left:16px}
+.facts dt{font-size:.8125rem;font-weight:700;color:var(--line)}
+.facts dd{font-weight:600;line-height:1.5;margin-top:4px}
+
+/* ---------- Section band (timetable section header) ---------- */
+.sec{margin-top:var(--gap)}
+.title + .sec{margin-top:48px}
+.band{
+  display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+  background:var(--line);color:#fff;
+  padding:10px 16px;
+}
+.route{position:relative}
+.route + .route::before{content:'';position:absolute;left:var(--rx);margin-left:-2px;width:4px;top:calc(var(--gap) * -1);height:var(--gap);background:var(--line)}
+.route .band{position:relative}
+.route .band::after{
+  content:'';position:absolute;left:var(--rx);top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;
+  border-radius:50%;border:3px solid #fff;background:var(--line);
+}
+.band h2{font-size:1.375rem;font-weight:800;letter-spacing:-.01em}
+.band p{font-size:.875rem;font-weight:600;opacity:.85}
+
+.cols{
+  display:grid;grid-template-columns:var(--when) var(--rail) 1fr;
+  font-size:.8125rem;font-weight:700;color:var(--ink-2);
+  border-bottom:1px solid var(--rule);
+  padding:8px 0;
+  position:relative;
+}
+.route .cols::after{content:'';position:absolute;left:var(--rx);margin-left:-2px;width:4px;top:0;bottom:-1px;background:var(--line)}
+.cols span:last-child{grid-column:3}
+
+/* ---------- Line of stops ---------- */
+.line > li{
+  display:grid;grid-template-columns:var(--when) var(--rail) minmax(0,1fr);
+  border-bottom:1px solid var(--hair);
+}
+.line > li:last-child{border-bottom:2px solid var(--rule)}
+.when{
+  padding:20px 16px 24px 0;
+  font-size:1.375rem;font-weight:800;line-height:1.25;letter-spacing:-.01em;white-space:nowrap;
+  border-right:1px solid var(--hair);
+  transition:color .45s cubic-bezier(.16,1,.3,1);
+}
+.when span{display:block;font-size:1rem;font-weight:700;color:var(--ink-2);margin-top:4px;letter-spacing:0}
+.line > li.here .when{color:var(--line)}
+.rail{position:relative}
+.rail::before{
+  content:'';position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:var(--line);
+}
+.line > li:first-child .rail::before{top:28.8px}
+.line > li:last-child .rail::before{bottom:auto;height:28.8px}
+.route + .route .line > li:first-child .rail::before{top:0}
+.route.cont .line > li:last-child .rail::before{bottom:0;height:auto}
+.rail::after{
+  content:'';position:absolute;left:50%;top:28.8px;
+  width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;
+  background:var(--line);border:3px solid var(--line);
+  transition:transform .45s cubic-bezier(.16,1,.3,1);
+}
+/* 운행 중: 빈 고리 + 위로 이어지는 점선 */
+.line > li.on .rail::after{background:var(--paper)}
+.line > li.on:first-child .rail::before{
+  top:0;
+  background:
+    repeating-linear-gradient(var(--line) 0 4px,transparent 4px 7px) top/4px 22px no-repeat,
+    linear-gradient(var(--line),var(--line)) 0 28.8px/4px 100% no-repeat;
+}
+.line > li.here .rail::after{transform:scale(1.35)}
+.what{padding:24px 0 28px 12px;max-width:72ch}
+.what h3{font-size:1.375rem;font-weight:800;line-height:1.3;letter-spacing:-.015em}
+.what .role{font-weight:600;color:var(--ink-2);margin-top:2px}
+.what ul{margin-top:12px}
+.what li{position:relative;padding-left:1.1em;margin-top:6px}
+.what li::before{content:'';position:absolute;left:0;top:.8em;width:6px;height:1px;background:var(--ink)}
+.what .tags{margin-top:12px;font-size:.875rem;color:var(--ink-2)}
+.what .tags b{font-weight:700;color:var(--ink)}
+.status{
+  display:inline-block;vertical-align:middle;margin-left:.5em;
+  font-size:.75rem;font-weight:700;color:var(--line);
+  border:1.5px solid var(--line);padding:0 .5em;border-radius:2px;line-height:1.6;letter-spacing:0;
+}
+
+/* ---------- Tables ---------- */
+table{width:100%;border-collapse:collapse}
+thead th{
+  text-align:left;font-size:.8125rem;font-weight:700;color:var(--ink-2);
+  padding:8px 16px 8px 0;border-bottom:1px solid var(--rule);
+}
+tbody td,tbody th{
+  text-align:left;vertical-align:top;
+  padding:16px 16px 16px 0;border-bottom:1px solid var(--hair);
+}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:2px solid var(--rule)}
+tbody th{font-weight:700;width:calc(var(--when) + var(--rail));white-space:nowrap}
+td.name{font-weight:700}
+td.sub{color:var(--ink-2)}
+.skills td{line-height:1.8}
+
+/* ---------- Close ---------- */
+.close{
+  margin-top:96px;padding-top:32px;
+  border-top:2px solid var(--rule);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;
+}
+.close h2{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:800;letter-spacing:-.025em;line-height:1.2}
+.close p{color:var(--ink-2);margin-top:8px}
+.close .go{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--line);color:#fff;font-weight:700;text-decoration:none;
+  padding:14px 24px;border-radius:2px;
+  transition:background-color .2s cubic-bezier(.16,1,.3,1);
+}
+.close .go:hover{background:var(--line-deep)}
+.close .go svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+footer{max-width:1120px;margin:0 auto;padding:24px;font-size:.8125rem;color:var(--ink-2);border-top:1px solid var(--hair)}
+
+/* ---------- Narrow ---------- */
+@media (max-width:760px){
+  :root{--rail:2rem}
+  :root{--rx:calc(var(--rail) / 2);--gap:56px}
+  html{scroll-padding-top:116px}
+  .mast-date{display:none}
+  .mast-in{flex-wrap:wrap;height:auto;gap:0 16px;padding:10px 16px 0}
+  .mast-end{margin-left:auto}
+  .mast nav{order:3;flex-basis:100%;gap:20px;font-size:.9375rem;margin-top:10px;padding:6px 0 8px;border-top:1px solid rgba(255,255,255,.3);justify-content:space-between}
+  .title{grid-template-columns:1fr;padding-top:40px}
+  .facts{grid-column:1;grid-row:auto}
+  .band{padding-left:calc(var(--rail) + 12px)}
+  .when{border-right:0}
+  .mast-out{padding:6px 10px}
+  main{padding:0 16px 80px}
+  .title{padding-top:48px}
+  .lede{font-size:1.0625rem}
+  .cols{display:none}
+  .line > li{grid-template-columns:var(--rail) minmax(0,1fr)}
+  .line > li .when{grid-column:2;grid-row:1;padding:18px 0 0 12px;font-size:1.25rem}
+  .when span{display:inline;margin:0 0 0 .3em;font-size:.9375rem}
+  .line > li .rail{grid-column:1;grid-row:1 / span 2}
+  .line > li .what{grid-column:2;grid-row:2;padding-top:4px}
+  .what h3{font-size:1.25rem}
+  .band h2{font-size:1.25rem}
+  .certs thead,.skills thead{display:none}
+  .certs tr,.skills tr{display:block;padding:16px 0;border-bottom:1px solid var(--hair)}
+  .certs tr:last-child,.skills tr:last-child{border-bottom:2px solid var(--rule)}
+  .certs td,.certs th,.skills td,.skills th{display:block;width:auto;border:0 !important;padding:0}
+  .skills td{padding-top:4px}
+}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="mast-in">
+    <a class="mast-id" href="#top">JUNG LEE<span>이력 시간표</span></a>
+    <nav aria-label="섹션">
+      <a href="#work">경력</a>
+      <a href="#edu">학력·병역</a>
+      <a href="#act">활동</a>
+      <a href="#cert">자격</a>
+      <a href="#skill">기술</a>
+    </nav>
+    <div class="mast-end">
+      <span class="mast-date">2026.11 기준</span>
+      <a class="mast-out" href="https://www.linkedin.com/in/jung-lee-bb2900303/" target="_blank" rel="noopener">LinkedIn<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="title">
+    <h1>이정<span>Jung Lee</span></h1>
+    <p class="lede">클라우드 인프라와 SAP Cloud ERP 운영을 실무로 경험한 엔지니어입니다. 한국어와 영어를 모두 Native 수준으로 쓰며, 주한미군 웹사이트 프로젝트를 팀 리더로 이끌었습니다.</p>
+    <dl class="facts">
+      <div><dt>현재</dt><dd>SAP Korea<br>GCO TSM Intern</dd></div>
+      <div><dt>학교</dt><dd>한양대학교<br>정보시스템학과</dd></div>
+      <div><dt>언어</dt><dd>한국어 · English<br>모두 Native</dd></div>
+      <div><dt>자격</dt><dd>AWS&nbsp;ANS · AWS&nbsp;SAA<br>SQLD</dd></div>
+    </dl>
+  </section>
+
+  <section class="sec route cont" id="work" aria-labelledby="h-work">
+    <div class="band"><h2 id="h-work">경력</h2><p>Work Experience</p></div>
+    <div class="cols" aria-hidden="true"><span>기간</span><span></span><span>소속 · 역할 · 한 일</span></div>
+    <ol class="line">
+      <li class="on">
+        <div class="when">2025.07<span>– 현재</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>SAP Korea <span class="status">재직 중</span></h3>
+          <p class="role">GCO Technical Service Manager Intern</p>
+          <ul>
+            <li>RISE with SAP S/4HANA Private Cloud Edition 고객사의 SAP 제품 기술 오류 티켓을 분석하고 해결</li>
+            <li>SAP 기술 지식과 Azure · AWS 클라우드 지식을 바탕으로 한 기술 지원</li>
+            <li>한국어 · 영어로 고객사와 글로벌 팀 사이의 기술 커뮤니케이션</li>
+          </ul>
+          <p class="tags"><b>다룬 기술</b> S/4HANA · SAP HANA · SAP BTP · Azure · AWS</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">2025.02<span>– 2025.03</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>Webcash</h3>
+          <p class="role">Cloud Infrastructure Management Intern</p>
+          <ul>
+            <li>GPU 클러스터를 Kubernetes · Docker · Terraform 으로 오케스트레이션하고 관리하는 프로젝트에 참여</li>
+            <li>vLLM 서빙 인프라 구성, Prometheus · Grafana 로 GPU 사용률 · 온도 · 전력 모니터링</li>
+            <li>Terraform 으로 셋업을 자동화해 같은 인프라를 반복 배포할 수 있게 정리</li>
+          </ul>
+          <p class="tags"><b>다룬 기술</b> Kubernetes · Docker · Terraform · Ansible · Prometheus · Grafana · vLLM</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">2023.11<span>– 2024.05</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>3-2 GSAB, Camp Humphreys</h3>
+          <p class="role">Team Leader · Full-stack Developer (KATUSA 복무 중)</p>
+          <ul>
+            <li>주한미군과 가족 약 40,000명을 위한 정보 웹사이트를 팀 리더로 기획 · 개발 · 배포 (AWS EC2 · S3)</li>
+            <li>미군 장교들과 주간 미팅으로 콘텐츠를 검증, 부대 Welcome Packet 에 공식 포함</li>
+            <li>리더십으로 미 육군 표창 2회 수상: Army Achievement Medal(AAM), Certificate of Achievement(COA)</li>
+          </ul>
+          <p class="tags"><b>다룬 기술</b> JavaScript · Node.js · HTML/CSS · AWS EC2 · AWS S3</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">2021.08<span>– 2021.11</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>Fin&amp;Pin</h3>
+          <p class="role">Data Web Development Intern · 창업 멤버</p>
+          <ul>
+            <li>AI 기반 ESG 평가 스타트업 창업팀에 합류해 ESG 평가지표 데이터베이스 구축</li>
+            <li>공개 출처에서 ESG 평가 데이터를 모으는 Python 웹 스크래핑 프로그램 개발</li>
+            <li>스타트업 지원 프로그램 최종 평가 "최우수" 등급에 기여</li>
+          </ul>
+          <p class="tags"><b>다룬 기술</b> Python · BeautifulSoup4 · Selenium · DART API</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="sec route cont" id="edu" aria-labelledby="h-edu">
+    <div class="band"><h2 id="h-edu">학력 · 병역</h2><p>Education · Military Service</p></div>
+    <div class="cols" aria-hidden="true"><span>기간</span><span></span><span>기관 · 내용</span></div>
+    <ol class="line">
+      <li class="on">
+        <div class="when">2021.03<span>– 현재</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>한양대학교 <span class="status">재학 중</span></h3>
+          <p class="role">공과대학 정보시스템학과 · 4년 전액장학</p>
+          <ul>
+            <li>관련 과목: ERP System · Database Systems · Computer Network</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">2021.11<span>– 2024.05</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>KATUSA · 주한 미8군</h3>
+          <p class="role">U.S. Army Garrison Korea Support Group · 만기전역</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="sec route" id="act" aria-labelledby="h-act">
+    <div class="band"><h2 id="h-act">활동</h2><p>Activities</p></div>
+    <div class="cols" aria-hidden="true"><span>기간</span><span></span><span>단체 · 역할 · 한 일</span></div>
+    <ol class="line">
+      <li class="on">
+        <div class="when">2026.01<span>– 현재</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>Kubernetes Korea Group <span class="status">활동 중</span></h3>
+          <p class="role">Organizer</p>
+          <ul>
+            <li>국내 대표 Kubernetes 커뮤니티에서 컨퍼런스 기획 · 실행과 마케팅 운영 지원 (참가자 900명 이상 규모 행사)</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">2025.05<span>– 2025.12</span></div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>한양대 창업팀 H-Smile</h3>
+          <p class="role">Team Leader · Cloud Management &amp; Deployment</p>
+          <ul>
+            <li>한양대 창업경진대회에서 포토부스 발견 · 앨범 앱 "3,2,1 Cheese" 의 개발과 클라우드 배포를 처음부터 끝까지 주도</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">대학 재학 중</div>
+        <div class="rail" aria-hidden="true"></div>
+        <div class="what">
+          <h3>대학 마라톤 동아리</h3>
+          <p class="role">운영진 (Executive)</p>
+          <ul>
+            <li>회원 240명 이상 규모 동아리의 정기 러닝 · 대회 참가 · 회원 관리 운영</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="sec" id="cert" aria-labelledby="h-cert">
+    <div class="band"><h2 id="h-cert">자격</h2><p>Certifications</p></div>
+    <table class="certs">
+      <thead><tr><th scope="col">취득</th><th scope="col">자격</th><th scope="col">발급</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">2025.10</th><td class="name">AWS Certified Advanced Networking – Specialty</td><td class="sub">Amazon Web Services</td></tr>
+        <tr><th scope="row">2024.08</th><td class="name">AWS Certified Solutions Architect – Associate</td><td class="sub">Amazon Web Services</td></tr>
+        <tr><th scope="row">2024.04</th><td class="name">SQLD (SQL 개발자)</td><td class="sub">한국데이터산업진흥원</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sec" id="skill" aria-labelledby="h-skill">
+    <div class="band"><h2 id="h-skill">기술</h2><p>Skills</p></div>
+    <table class="skills">
+      <thead><tr><th scope="col">분야</th><th scope="col">항목</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">클라우드 · 인프라</th><td>AWS · Azure · Kubernetes · Docker · Terraform · Ansible · Prometheus · Grafana · Linux</td></tr>
+        <tr><th scope="row">SAP</th><td>RISE with SAP · S/4HANA · SAP HANA · SAP BTP</td></tr>
+        <tr><th scope="row">프로그래밍 · 데이터</th><td>Python · JavaScript · Node.js · C · SQL · R · SPSS · 웹 스크래핑(BeautifulSoup4 · Selenium)</td></tr>
+        <tr><th scope="row">언어</th><td>한국어 Native · English Native · 中文 Basic</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="close" aria-labelledby="h-close">
+    <div>
+      <h2 id="h-close">연락은 LinkedIn 으로 받습니다</h2>
+      <p>한국어와 영어 모두 편하게 보내 주세요.</p>
+    </div>
+    <a class="go" href="https://www.linkedin.com/in/jung-lee-bb2900303/" target="_blank" rel="noopener">LinkedIn 프로필 열기<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+  </section>
+
+</main>
+
+<footer>© 2026 Jung Lee · 2026년 11월 기준 이력</footer>
+
+<script>
+// 현재 역 표시: 화면 가운데 띠를 지나는 행의 점을 키운다. 내용은 처음부터 보인다.
+const stops = document.querySelectorAll('.line > li');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('here', e.isIntersecting)),
+    { rootMargin: '-45% 0px -45% 0px' });
+  stops.forEach(li => io.observe(li));
+}
+</script>
+</body>
+</html>
