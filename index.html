@@ -161,7 +161,7 @@ header.scrolled{border-bottom-color:var(--line)}
 
 /* ===== Stats ===== */
 .stats{background:#fff;padding:86px 0}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .stat{
   text-align:center;padding:38px 16px;border-radius:var(--radius);
   background:var(--bg-soft);transition:transform .25s,box-shadow .25s;
@@ -457,7 +457,7 @@ body{min-width:0}
         <h1>클라우드 인프라와<br>SAP를 잇는<br><span class="hl">엔지니어, 이정</span>입니다</h1>
         <p class="lead">
           <b>40,000명이 쓰는 미군 웹사이트</b>를 만들었고, <b>GPU 16장을 Kubernetes로 오케스트레이션</b>했으며,
-          지금은 SAP Korea에서 <b>대기업 4개사 · 81개 SAP 시스템</b>의 클라우드 랜드스케이프를 다루고 있습니다.
+          지금은 SAP Korea에서 <b>RISE with SAP S/4HANA PCE</b> 고객 시스템의 클라우드 기술 운영을 맡고 있습니다.
         </p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-green">연락하기</a>
@@ -490,11 +490,6 @@ body{min-width:0}
 <section class="stats">
   <div class="wrap">
     <div class="stats-grid">
-      <div class="stat reveal">
-        <div class="num"><em data-count="81">0</em></div>
-        <div class="label">담당 SAP 시스템</div>
-        <div class="sub">대기업 4개사 · Azure/AWS 이중 클라우드</div>
-      </div>
       <div class="stat reveal">
         <div class="num"><em data-count="40000">0</em>+</div>
         <div class="label">미군 웹사이트 연간 사용자</div>
@@ -564,7 +559,7 @@ body{min-width:0}
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-tag">Featured — SAP Korea</span>
-      <h2 class="sec-title">대기업 4개사, 81개 시스템,<br>이중 클라우드 위의 S/4HANA</h2>
+      <h2 class="sec-title">엔터프라이즈 클라우드 위의<br>S/4HANA 기술 운영</h2>
       <p class="sec-desc">RISE with SAP S/4HANA Private Cloud Edition 고객사의 랜드스케이프를 기술적으로 지원하는 GCO Technical Service Manager 업무를 수행하고 있습니다.</p>
     </div>
 
@@ -572,17 +567,10 @@ body{min-width:0}
       <div class="role">SAP Korea — <em>GCO Technical Service Manager</em></div>
       <div class="period">2025.07 ~ 재직 중 · Enterprise Cloud Services (ECS)</div>
       <p>
-        SK On · SK ecoplant · Kolmar Korea · 여천NCC 4개 대기업 고객사의 SAP 시스템 기술 이슈를
-        SAP 기술 전문성과 클라우드 지식 기반으로 트러블슈팅합니다. HANA MDC · Cloud Connector HA ·
-        SAP Router SNC · SP/Kernel/인증서 라이프사이클 · GxP/EOS 규제 대응까지, S/4HANA PCE 운영의
-        전 범위를 다룹니다.
+        대기업 고객사의 SAP 시스템 기술 이슈를 SAP 기술 전문성과 클라우드 지식 기반으로
+        트러블슈팅합니다. HANA DB · Cloud Connector · SAP Router · SP/Kernel/인증서 라이프사이클 ·
+        규제 대응까지, S/4HANA PCE 운영의 전 범위를 다룹니다.
       </p>
-      <div class="sap-metrics">
-        <div><b>81</b>SAP 시스템</div>
-        <div><b>99.7%</b>PROD SLA</div>
-        <div><b>3,892 GiB</b>최대 HANA 인스턴스</div>
-        <div><b>2 Clouds</b>Azure + AWS 병렬</div>
-      </div>
     </div>
 
     <div class="sap-photo reveal">
@@ -594,75 +582,20 @@ body{min-width:0}
       </div>
     </div>
 
-    <div class="cust-grid">
-      <div class="cust b-blue reveal">
-        <div class="cust-top">
-          <div class="cust-name">SK On</div>
-          <span class="cust-cid cid-blue">AZURE · 27 SYSTEMS</span>
-        </div>
-        <div class="env">S/4HANA PCE 2023 · Korea Central + Korea South DR</div>
-        <ul>
-          <li>PROD HANA <b>M128ms 3,892 GiB</b> — 담당 4개사 중 최대 인스턴스</li>
-          <li>DR 6개 시스템 Standby 상태 관리, 2026-04 Go-Live 초기 안정화 지원</li>
-          <li>SAP Router 2식으로 SuccessFactors ECP ↔ S/4HANA <b>SNC Level 3</b> 연동 운영</li>
-          <li>RFC Authorization Check Kernel 업데이트 — 마감 대비 <b>5개월 조기 완료</b></li>
-        </ul>
-      </div>
-      <div class="cust b-orange reveal">
-        <div class="cust-top">
-          <div class="cust-name">SK ecoplant</div>
-          <span class="cust-cid cid-orange">AWS · 26 SYSTEMS</span>
-        </div>
-        <div class="env">S/4HANA PCE 2023 · Seoul + Frankfurt Multi-Region 병렬</div>
-        <ul>
-          <li>DR이 아닌 <b>독립 병렬 2개 랜드스케이프</b>(Seoul 13 + Frankfurt 13) 운영</li>
-          <li>Seoul HANA <b>x2idn.32xlarge 2,048 GiB</b> — AWS 최상급 인스턴스</li>
-          <li>CloudLM Add-On 6개 시스템 일괄 배포 패턴 정립</li>
-          <li>Top Issue(SAP Start Service 등) 만료일 이전 전건 조치 완료</li>
-        </ul>
-      </div>
-      <div class="cust b-pink reveal">
-        <div class="cust-top">
-          <div class="cust-name">Kolmar Korea</div>
-          <span class="cust-cid cid-pink">AWS · 13 SYSTEMS</span>
-        </div>
-        <div class="env">S/4HANA PCE 2021 · GxP 인증 환경 · FORTINET VPN</div>
-        <ul>
-          <li><b>GxP 컴플라이언스</b>(IQ/OQ/PQ Validation)를 준수한 변경 관리 수행</li>
-          <li>PROD HANA 512 + 976 GiB Scale-up 이중 구성 고부하 환경</li>
-          <li>SAP Note 기반 <b>Kernel 7.85 → 7.93 업그레이드 로드맵</b> 준비</li>
-          <li>FORTINET VPN DPD 안정성 테스트 및 리스크 관리</li>
-        </ul>
-      </div>
-      <div class="cust b-green reveal">
-        <div class="cust-top">
-          <div class="cust-name">Yeochun NCC</div>
-          <span class="cust-cid cid-green">AZURE · 15 SYSTEMS</span>
-        </div>
-        <div class="env">S/4HANA PCE 2023 · Brownfield 이관 · EOS 24×7</div>
-        <ul>
-          <li><b>영어 전용(EOS)</b> 서비스 요청 처리 — Sub-Contractor Accenture 협업</li>
-          <li>Brownfield SUM DMO 마이그레이션 이후 안정화 지원</li>
-          <li>Web Dispatcher 3식 HotStandBy + Azure LB 인증서 관리</li>
-          <li>인증서 만료 인시던트 학습 → <b>재발 방지 체크리스트 정립</b></li>
-        </ul>
-      </div>
-    </div>
-
     <div class="sap-achieve reveal">
       <h3>핵심 성과 — <em>리스크를 절차로 만드는 운영</em></h3>
       <div class="achieve-grid">
         <div class="achieve">
           <b>Top Issue 5개월 조기 조치</b>
-          <p>RFC Authorization Check 강화(Top Issue) — SAP Note 검토, CMP 창 내 Kernel 업데이트, SM19/SM20 감사 로그 사전 점검으로 마감(2026-08) 대비 5개월 이른 2026-03 완료.</p>
+          <p>SAP Top Issue 대응 — SAP Note 검토, 정기 변경 창 내 Kernel 업데이트, 사전 점검으로 마감 대비 5개월 일찍 완료.</p>
         </div>
         <div class="achieve">
           <b>인증서 3단계 사전점검 체계</b>
-          <p>LB → Web Dispatcher → ABAP → Cloud Connector 교체 표준 순서 정립, D-30/D-14/D-7 체크포인트 도입. 이후 4개사 전체 인증서 만료 인시던트 0건.</p>
+          <p>인증서 교체 표준 순서 정립, D-30/D-14/D-7 체크포인트 도입. 이후 담당 고객사 인증서 만료 인시던트 0건.</p>
         </div>
         <div class="achieve">
           <b>주간 상태 Green 유지</b>
-          <p>규제(GxP·EOS)·언어·아키텍처가 전부 다른 4개사를 병렬 담당하며 CFU Dashboard·EWA·에스컬레이션 프로세스로 선제 리스크 관리 — SLA 위반 없이 운영.</p>
+          <p>규제·언어·아키텍처가 서로 다른 고객사를 병렬 담당하며 EWA·에스컬레이션 프로세스로 선제 리스크 관리 — SLA 위반 없이 운영.</p>
         </div>
       </div>
     </div>
@@ -691,7 +624,7 @@ body{min-width:0}
           <div class="role">GCO Technical Service Manager Intern</div>
           <div class="period">2025.07 ~ 재직 중</div>
           <ul>
-            <li>SK On·SK ecoplant·Kolmar Korea·여천NCC·E1 등 대기업 고객사의 SAP 제품 관련 기술 오류 티켓 트러블슈팅·해결</li>
+            <li>대기업 고객사의 SAP 제품 관련 기술 오류 티켓 트러블슈팅·해결</li>
             <li>S/4HANA PCE·HANA DB·BTP·Cloud Connector 등 SAP 전 스택과 Azure/AWS 클라우드 지식 기반 기술 지원</li>
             <li>EWA 분석, Top Issue 대응, 인증서 라이프사이클 관리 등 TSM 표준 운영 업무 수행</li>
           </ul>
@@ -881,9 +814,9 @@ body{min-width:0}
       <div class="skill-group sg-pink reveal">
         <h3>Operations & Collaboration</h3>
         <div class="chips">
-          <span>SLA 관리 (99.7%)</span><span>GxP · EOS 컴플라이언스</span><span>RCA · 장애 대응</span>
+          <span>SLA 관리</span><span>규제 컴플라이언스</span><span>RCA · 장애 대응</span>
           <span>ServiceNow</span><span>Jira · Confluence</span><span>한/영 이중 커뮤니케이션</span>
-          <span>글로벌 협업 (NTT · TCS · Accenture)</span>
+          <span>글로벌 협업</span>
         </div>
       </div>
     </div>
@@ -897,10 +830,8 @@ body{min-width:0}
     <h2>함께 일할 준비가<br><span class="hl">되어 있습니다</span></h2>
     <p>클라우드 인프라, SAP, 그리고 그 사이의 모든 것 — 편하게 연락 주세요. 한국어와 영어 모두 환영합니다.</p>
     <div class="contact-actions">
-      <a href="mailto:jung.lee01@sap.com" class="btn btn-green">이메일 보내기</a>
-      <a href="https://www.linkedin.com/in/jung-lee-bb2900303/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn 프로필</a>
+      <a href="https://www.linkedin.com/in/jung-lee-bb2900303/" target="_blank" rel="noopener" class="btn btn-green">LinkedIn 프로필</a>
     </div>
-    <div class="contact-email">jung.lee01@sap.com · Seoul, South Korea</div>
   </div>
 </section>
 
@@ -924,9 +855,7 @@ body{min-width:0}
       <div>
         <h5>Contact</h5>
         <ul>
-          <li><a href="mailto:jung.lee01@sap.com">jung.lee01@sap.com</a></li>
           <li><a href="https://www.linkedin.com/in/jung-lee-bb2900303/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li>Seoul, South Korea</li>
         </ul>
       </div>
     </div>
